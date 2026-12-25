@@ -1,6 +1,6 @@
 # Data
 
-Download from Kaggle: <dataset-link>
+Download from Kaggle: <[dataset-link](https://kaggle.com/datasets/ef52b6f0aae211faedc82c2c45455f88509d3bbce6ed984894461226aec5de95)>
 
 ## Structure
 - dev/       CORD-v2 receipts (validation split) with synthetic damage
