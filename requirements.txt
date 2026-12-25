@@ -1,0 +1,33 @@
+# Core data processing
+numpy
+pandas
+scipy
+Pillow
+
+# Deep Learning
+torch==2.11.0
+transformers>=4.49
+accelerate
+
+# Quantization
+bitsandbytes==0.51.0
+
+# Vision Language Model
+qwen-vl-utils
+
+# OCR
+paddlepaddle==3.0.0
+paddleocr>=3.0
+
+# Statistical analysis
+statsmodels
+sympy
+
+# Visualization
+matplotlib
+
+# Hugging Face
+huggingface-hub
+
+# Kaggle
+kagglehub
